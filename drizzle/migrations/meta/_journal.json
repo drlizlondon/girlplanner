@@ -50,6 +50,13 @@
       "when": 1794518968768,
       "tag": "0006_completed_today",
       "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795335764786,
+      "tag": "0007_qm8_assistant_add_tasks",
+      "breakpoints": true
     }
   ]
 }

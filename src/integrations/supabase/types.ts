@@ -572,6 +572,8 @@ export type Database = {
           id: string
           priority: string
           project_id: string | null
+          source: string | null
+          source_ref: string | null
           status: string
           thoughts: string | null
           title: string
@@ -588,6 +590,8 @@ export type Database = {
           id?: string
           priority?: string
           project_id?: string | null
+          source?: string | null
+          source_ref?: string | null
           status?: string
           thoughts?: string | null
           title: string
@@ -604,6 +608,8 @@ export type Database = {
           id?: string
           priority?: string
           project_id?: string | null
+          source?: string | null
+          source_ref?: string | null
           status?: string
           thoughts?: string | null
           title?: string
@@ -663,6 +669,10 @@ export type Database = {
           p_source: string
           p_title: string
         }
+        Returns: Json
+      }
+      assistant_add_tasks: {
+        Args: { p_key: string; p_tasks: Json }
         Returns: Json
       }
       assistant_completed_by_date: {
